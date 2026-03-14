@@ -1,0 +1,218 @@
+/* =============================================
+   PROFIL SAYA - style.css
+   Tema: Grey Modern
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ---- CSS Variables ---- */
+:root {
+  --bg: #b0b0b0;
+  --surface: #d4d4d4;
+  --accent: #3a3a3a;
+  --accent-light: #c0c0c0;
+  --text: #1a1a1a;
+  --text-muted: #666666;
+  --border: #a0a0a0;
+  --shadow: 0 2px 16px rgba(0,0,0,0.08);
+  --radius: 0px;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.8;
+  font-size: 17px;
+  padding: 2rem 1rem 4rem;
+}
+
+/* ---- Layout Container ---- */
+body > * {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---- Header ---- */
+header {
+  text-align: center;
+  padding: 3.5rem 2rem 2.5rem;
+  background: var(--surface);
+  border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+  margin-bottom: 0;
+}
+
+header h1 {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+
+header hr {
+  display: none;
+}
+
+header hr {
+  display: none;
+}
+
+/* ---- Foto Profil ---- */
+body > h2:first-of-type,
+h2:first-of-type {
+  margin-top: 0;
+}
+
+/* Foto profil section */
+body > h2 + img {
+  display: block;
+  margin: 0 auto 0.5rem;
+  border-radius: 0;
+  border: 4px solid var(--accent);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  object-fit: cover;
+  width: 200px !important;
+  height: 200px !important;
+}
+
+/* ---- Card Sections ---- */
+h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--surface);
+  background: var(--accent);
+  padding: 0.8rem 2rem;
+  margin-top: 2rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+/* Wrap konten dalam card */
+p, ul, ol {
+  background: var(--surface);
+  padding: 1.4rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+  border: 1px solid var(--border);
+}
+
+h2 + p,
+h2 + ul,
+h2 + ol {
+  border-radius: 0 0 var(--radius) var(--radius);
+  margin-top: 0;
+  border-top: none;
+}
+
+p + p {
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+/* ---- Lists ---- */
+ul, ol {
+  padding-left: 3rem;
+  padding-right: 2rem;
+}
+
+li {
+  margin-bottom: 0.6rem;
+  color: var(--text);
+}
+
+li:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Links ---- */
+a {
+  color: #555555;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px dotted #888;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+a:hover {
+  color: #1c1c1c;
+  border-bottom-style: solid;
+}
+
+/* ---- Strong / Bold ---- */
+strong {
+  color: #2e2e2e;
+  font-weight: 600;
+}
+
+/* ---- Horizontal Rule ---- */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+/* ---- Footer ---- */
+footer {
+  background: var(--accent);
+  color: #e0e0e0;
+  text-align: center;
+  padding: 2rem 2rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  box-shadow: var(--shadow);
+}
+
+footer p {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  color: #e0e0e0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- Em (italic caption) ---- */
+em {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 480px) {
+  body {
+    padding: 1rem 0.5rem 3rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  body > h2 + img {
+    width: 150px !important;
+    height: 150px !important;
+  }
+}
